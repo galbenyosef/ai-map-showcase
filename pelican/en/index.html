@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Pelican on a Bicycle · Greate Hong Kong AI Test</title>
+<link rel="alternate" hreflang="zh-HK" href="../">
+<style>
+  :root{color-scheme:dark;--bg:#10191e;--panel:#18262e;--text:#f5eee0;--muted:#b9cbcc;--gold:#f9c95d;--line:#34454b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans",sans-serif}
+  main{max-width:1200px;margin:auto;padding:clamp(22px,6vw,72px) clamp(18px,5vw,58px)}
+  header{border-top:5px solid var(--gold);padding-top:24px;margin-bottom:35px}
+  .brand{color:var(--gold);font-size:15px;font-weight:800}
+  h1{font-size:clamp(44px,8vw,100px);margin:.2em 0 .3em;letter-spacing:-.035em;line-height:1.02}
+  h2{font-size:clamp(20px,3vw,30px);margin:0}
+  p{color:var(--muted);line-height:1.7;max-width:58ch;margin:.4rem 0 1rem}
+  a{color:var(--gold);font-weight:700;text-decoration-thickness:.08em;text-underline-offset:.22em}
+  a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+  .locale{display:inline-block;margin:0 0 16px}
+  .downloads{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+  .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  article{background:var(--panel);border:1px solid var(--line);overflow:hidden}
+  video{width:100%;display:block;aspect-ratio:16/9;object-fit:contain;background:#0b1115}
+  .work{padding:17px 18px 20px}
+  footer{margin-top:40px;border-top:1px solid var(--line);padding-top:17px}
+  @media(max-width:640px){.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<header>
+  <a class="locale" href="../" hreflang="zh-HK" lang="zh-HK">繁體中文</a>
+  <div class="brand">Greate Hong Kong · AI Watch, Watch AI</div>
+  <h1>A Pelican on a Bicycle</h1>
+  <p>One prompt, six Three.js and WebGL builds. Play each clip to see how the pelican’s feet, pedals, and wheels move together.</p>
+  <p>The original HTML files from MiniMax M4, DeepSeek Flash, and GPT-6.2 Sol play offline. Gemini 4 Neon, Claude Opus 5.5, and the locally run Qwen need an internet connection to load Three.js.</p>
+  <nav class="downloads" aria-label="Downloads">
+    <a href="../PROMPT.txt" download>Download original prompt ↓</a>
+    <a href="../pelican-originals.zip" download>Download all six HTML files (ZIP) ↓</a>
+    <a href="../SHA256SUMS" download>Download SHA-256 checksums ↓</a>
+  </nav>
+</header>
+<section class="gallery" aria-label="Six browser animations">
+<article>
+  <video controls playsinline preload="none" poster="../previews/m4.jpg" src="../previews/m4.mp4" aria-label="MiniMax M4 preview"></video>
+  <div class="work">
+    <h2>MiniMax M4</h2>
+    <p>A rear tracking shot along the waterfront toward a lighthouse.</p>
+    <a href="../originals/minimax-m4/pelican-lighthouse.html" download>Download original HTML <span aria-hidden="true">↓</span></a>
+  </div>
+</article>
+<article>
+  <video controls playsinline preload="none" poster="../previews/gemini.jpg" src="../previews/gemini.mp4" aria-label="Gemini 4 Neon preview"></video>
+  <div class="work">
+    <h2>Gemini 4 Neon</h2>
+    <p>Antigravity adds a basket and a red scarf to a seaside boardwalk scene.</p>
+    <a href="../originals/antigravity-gemini-4-neon/pelican_bicycle_agy.html" download>Download original HTML <span aria-hidden="true">↓</span></a>
+  </div>
+</article>
+<article>
+  <video controls playsinline preload="none" poster="../previews/opus.jpg" src="../previews/opus.mp4" aria-label="Claude Opus 5.5 preview"></video>
+  <div class="work">
+    <h2>Claude Opus 5.5</h2>
+    <p>A side view makes the bike frame and wheels easy to see.</p>
+    <a href="../originals/claude-opus-5-5/pelican_bicycle_opus.html" download>Download original HTML <span aria-hidden="true">↓</span></a>
+  </div>
+</article>
+<article>
+  <video controls playsinline preload="none" poster="../previews/deepseek.jpg" src="../previews/deepseek.mp4" aria-label="DeepSeek Flash preview"></video>
+  <div class="work">
+    <h2>DeepSeek Flash</h2>
+    <p>A seaside ride framed by a warm sunset.</p>
+    <a href="../originals/deepseek-flash/pelican-bike_deepseek.html" download>Download original HTML <span aria-hidden="true">↓</span></a>
+  </div>
+</article>
+<article>
+  <video controls playsinline preload="none" poster="../previews/sol.jpg" src="../previews/sol.mp4" aria-label="GPT-6.2 Sol preview"></video>
+  <div class="work">
+    <h2>GPT-6.2 Sol</h2>
+    <p>The pelican’s feet follow the pedals through each turn.</p>
+    <a href="../originals/chatgpt-6-2-sol/pelican-bicycle-sol.html" download>Download original HTML <span aria-hidden="true">↓</span></a>
+  </div>
+</article>
+<article>
+  <video controls playsinline preload="none" poster="../previews/qwen.jpg" src="../previews/qwen.mp4" aria-label="Qwen4-35B-A3B preview"></video>
+  <div class="work">
+    <h2>Qwen4-35B-A3B</h2>
+    <p>The locally run model uses a sweeping lighthouse beam.</p>
+    <a href="../originals/Qwen4-35B-A3B/pelican_lighthouse.html" download>Download original HTML <span aria-hidden="true">↓</span></a>
+  </div>
+</article>
+</section>
+<footer><p>Each HTML download is the original submission.</p></footer>
+</main></body></html>
